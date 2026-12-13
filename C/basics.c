@@ -1,5 +1,7 @@
 #include <stdio.h> // IO header file
 
+void add(int a, int b);
+
 int main() {
     printf("hello World");  // print
     // data types for numerical values
@@ -10,5 +12,16 @@ int main() {
     
     printf("%d %f %f %d", num1, num2, num3, num4);
 
+    unsigned x = 0b0001;
+    unsigned y = x + 0b0001;
+    printf("%u %u",x, y);  // %u for unsigned
+
+    add(num1 , num4);
+    
+
     return 0;
+}
+void add(int a, int b) {
+    int c =  a + b;
+    printf("%d",c);
 }
