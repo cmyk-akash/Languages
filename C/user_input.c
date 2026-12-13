@@ -1,12 +1,14 @@
 #include <stdio.h>
+#include <string.h>
 
-int main() {
+ int main() {
     int id = 0;
     char name[50];
     int age;
 
     printf("Enter name: \n");
-    scanf("%49s",name);
+    fgets( name, sizeof name, stdin);
+    name[strcspn(name, "\n")] = '\0';
 
     printf("Enter age: \n");
     scanf("%d",&age);
@@ -16,4 +18,4 @@ int main() {
     printf("%d %s %d ", id, name, age);
 
     return 0;
-}
+} 
